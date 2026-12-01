@@ -1,7 +1,7 @@
 # PCL2-FoggyIsland
 
 雾光之屿服务器客户端 — 基于 [PCL CE](https://github.com/PCL-Community/PCL-CE)（Apache-2.0）的社区二改版  
-A community build of PCL CE for the "Foggy Isle" private Minecraft server.
+A community build of PCL CE for the "Foggy Island" private Minecraft server.
 
 > **Not an official product.** This project is not affiliated with Mojang, Microsoft or the PCL project.
 
