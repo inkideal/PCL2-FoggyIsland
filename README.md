@@ -1,9 +1,39 @@
 # PCL2-FoggyIsland
 
-雾光之屿服务器客户端 — 基于 [PCL CE](https://github.com/PCL-Community/PCL-CE)（Apache-2.0）的社区二改版  
-A community build of PCL CE for the "Foggy Island" private Minecraft server.
+雾光之屿服务器客户端 — 基于 [PCL CE](https://github.com/PCL-Community/PCL-CE) 的第三方二次创作产物  
+A third-party derivative build of PCL CE for the "FoggyIsland" private Minecraft server.
 
-> **Not an official product.** This project is not affiliated with Mojang, Microsoft or the PCL project.
+---
+
+## 声明 / Disclaimer of Affiliation
+
+**中文**
+
+- 此版本为**雾光之屿第三方基于 PCL 独立进行二次创作的产物**，面向服务器内玩家**私域使用**。
+- 与 **LTCat（龙腾猫跃）**&#8203;、**PCL-Community**、**Mojang AB** 等**无隶属、授权等关系**。
+- **请不要向官方仓库反馈任何问题**，本版本的问题请提交至本仓库的 Issues。
+- 作者层级：
+  - 一级作者：**LTCat（龙腾猫跃）**&#8203;
+  - 二级作者：**PCL-Community**
+  - 三级作者：**ink_ideal**
+- 请支持 LTCat（龙腾猫跃）：https://ifdian.net/a/LTcat
+- 请支持 PCL-Community：https://github.com/PCL-Community/PCL-CE
+- **一级、二级作者不承担任何责任**；**此版本不代表一级、二级作者的意志**。
+
+**English**
+
+- This build is an **independent third-party derivative work based on PCL**, created by the FoggyIsland
+  community and intended for **private use by players of that server**.
+- It has **no affiliation, endorsement or authorization relationship** with **LTCat (龙腾猫跃)**&#8203;,
+  **PCL-Community**, **Mojang AB**, or any related entity.
+- **Please do not report issues caused by this build to the official repositories**; report them in
+  this repository's issue tracker instead.
+- Attribution chain: original author **LTCat (龙腾猫跃)**&#8203; → **PCL-Community** → this build's
+  maintainer **ink_ideal**.
+- Please support LTCat: https://ifdian.net/a/LTcat
+- Please support PCL-Community: https://github.com/PCL-Community/PCL-CE
+- **The original and upstream authors accept no liability** for this build, and **this build does not
+  represent their intentions**.
 
 ---
 
@@ -35,7 +65,7 @@ following the upstream redistribution guidelines (hence the `PCL2-` prefix).
 
 ## 微软登录说明 / Microsoft sign-in
 
-> 这一节是给用户和审核方看的，说明本项目如何调用 API。  
+> 本节说明本项目如何调用 API，供用户与审核方查阅。  
 > This section documents how the API is used.
 
 | 项目 / Item | 实现 / Implementation |
@@ -54,16 +84,25 @@ The launcher also shows a reminder encouraging users to purchase the game.
 
 ---
 
-## 离线模式 / Offline mode
+## 离线模式与正版校验边界 / Offline mode and verification boundary
 
-**中文**  
-离线档案仅用于本地启动，不调用任何 Microsoft、Xbox 或 Mojang 接口，也不提供、不索取正版令牌。
-使用离线档案无法进入正版服务器，也无法使用正版皮肤。
+**中文**
 
-**English**  
-Offline profiles are for local launching only. They do not call any Microsoft, Xbox or Mojang
-endpoint and do not obtain or supply any genuine token. Offline profiles cannot join online-mode
-servers and do not provide official skins.
+- **离线档案仅用于本地单机**，本项目不提供绕过正版校验的路径。
+- 离线档案不调用任何 Microsoft、Xbox 或 Mojang 接口，也不提供、不索取正版令牌。
+- 离线档案**不替代** Microsoft 正版身份，**不构成**绕过 Minecraft 所有权校验的手段。
+- 使用微软账号登录时，程序会强制调用 `/entitlements/mcstore` 校验游戏所有权，未持有正版**直接拒绝登录**。
+
+**English**
+
+- **Offline profiles are intended for local single-player use only**; this project does not provide
+  any path to bypass Minecraft ownership verification.
+- Offline profiles do not call any Microsoft, Xbox or Mojang endpoint and do not obtain or supply any
+  genuine token.
+- Offline profiles **do not substitute** a genuine Microsoft identity and **do not constitute** a means
+  of bypassing ownership verification.
+- When signing in with a Microsoft account, the launcher always verifies ownership through
+  `/entitlements/mcstore` and **rejects the sign-in** if the account does not own the game.
 
 ---
 
@@ -107,10 +146,9 @@ dotnet publish "Plain Craft Launcher 2/Plain Craft Launcher 2.csproj" \
   -c Release -r win-x64 --self-contained false -p:PublishSingleFile=true
 ```
 
-> 微软登录需要在构建时通过环境变量提供 OAuth Client ID（`PCL_MS_CLIENT_ID`），
-> 仓库中不包含任何凭据。  
-> Microsoft sign-in requires an OAuth Client ID supplied at build time via the
-> `PCL_MS_CLIENT_ID` environment variable. No credentials are stored in this repository.
+> 微软登录需要在构建时通过环境变量提供 OAuth Client ID（`PCL_MS_CLIENT_ID`），仓库中不包含任何凭据。  
+> Microsoft sign-in requires an OAuth Client ID supplied at build time via the `PCL_MS_CLIENT_ID`
+> environment variable. No credentials are stored in this repository.
 
 ---
 
@@ -124,19 +162,10 @@ Licensed under **Apache-2.0**, with upstream copyright and license notices retai
 
 ---
 
-## 免责声明 / Disclaimer
-
-**中文**  
-本项目仅供已购买 Minecraft: Java 版的玩家使用。不提供、不鼓励任何形式的盗版或绕过正版校验的功能。
-使用本软件产生的任何后果由使用者自行承担。
-
-**English**  
-This project is intended for players who own a legitimate copy of Minecraft: Java Edition. It does
-not provide or encourage piracy or any means of bypassing ownership verification. Use at your own risk.
-
----
-
 ## 反馈 / Feedback
 
-Issues: https://github.com/inkideal/PCL2-FoggyIsland/issues  
-Email: qq486258@outlook.com
+本版本的问题请**只提交到本仓库**，不要反馈给官方仓库。  
+Please report issues of this build **only in this repository**, not in the official ones.
+
+- Issues: https://github.com/inkideal/PCL2-FoggyIsland/issues
+- Email: qq486258@outlook.com
