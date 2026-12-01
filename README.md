@@ -70,7 +70,7 @@ servers and do not provide official skins.
 ## 隐私 / Privacy
 
 所有账号令牌仅存储在本机；不收集账号密码，不上传用户数据，遥测默认关闭。  
-详见 [隐私政策 / Privacy Policy](https://inkideal.github.io/PCL2-FoggyIsland/)。
+详见 [隐私政策 / Privacy Policy](https://www.github.com/inkideal/PCL2-FoggyIsland/PRIVACY.md)。
 
 All tokens stay on the local machine. No credentials are collected, no user data is uploaded, and
 telemetry is disabled by default.
