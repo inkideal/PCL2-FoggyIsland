@@ -88,24 +88,26 @@ The launcher also shows a reminder encouraging users to purchase the game.
 
 **中文**
 
-- **离线档案仅用于本地单机**，本项目不提供绕过正版校验的路径。
-- 离线档案不调用任何 Microsoft、Xbox 或 Mojang 接口，也不提供、不索取正版令牌。
-- 离线档案**不替代** Microsoft 正版身份，**不构成**绕过 Minecraft 所有权校验的手段。
-- 使用微软账号登录时，程序会强制调用 `/entitlements/mcstore` 校验游戏所有权，未持有正版**直接拒绝登录**。
+- 离线档案**仅用于本地单机或局域网游玩**，不联网、不连接任何在线服务器。
+- 离线模式**完全离线**：不调用 Microsoft、Xbox、Mojang 的任何接口，也不获取、不使用、不伪造任何正版令牌。
+- 离线档案的身份**仅在本机生成**（用户名 + 本地 UUID），不具备 Microsoft 正版身份，无法用于任何需要正版验证的场景。
+- 本项目**不提供、不引导**用离线身份连接在线服务器：启动器不会为离线档案配置服务器地址，也不提供"一键进服"入口。
+- 使用微软账号登录时，程序会强制调用 `/entitlements/mcstore` 校验游戏所有权，未持有正版**直接拒绝登录**；所有权校验不存在任何绕过路径。
 
 **English**
 
-- **Offline profiles are intended for local single-player use only**; this project does not provide
-  any path to bypass Minecraft ownership verification.
-- Offline profiles do not call any Microsoft, Xbox or Mojang endpoint and do not obtain or supply any
-  genuine token.
-- Offline profiles **do not substitute** a genuine Microsoft identity and **do not constitute** a means
-  of bypassing ownership verification.
+- Offline profiles are intended **for local single-player or LAN play only**. They work entirely
+  offline and do not connect to any online server.
+- Offline mode is **fully offline**: it contacts no Microsoft, Xbox or Mojang endpoint, and it never
+  obtains, uses or forges a genuine token.
+- An offline identity is **generated locally only** (username + local UUID). It carries no Microsoft
+  identity and cannot be used in any scenario that requires ownership verification.
+- This project **does not offer or encourage** joining online servers with an offline identity: the
+  launcher does not configure server addresses for offline profiles and provides no one-click join
+  entry for them.
 - When signing in with a Microsoft account, the launcher always verifies ownership through
-  `/entitlements/mcstore` and **rejects the sign-in** if the account does not own the game.
-
----
-
+  `/entitlements/mcstore` and **rejects the sign-in** if the account does not own the game. There is
+  no path that bypasses ownership verification.
 ## 隐私 / Privacy
 
 所有账号令牌仅存储在本机；不收集账号密码，不上传用户数据，遥测默认关闭。  
