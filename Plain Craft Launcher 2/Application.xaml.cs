@@ -70,7 +70,8 @@ public partial class Application
             // 设置初始窗口
             if (Config.Preference.ShowStartupLogo)
             {
-                Launcher.frmStart = new SplashScreen(@"Images\icon.ico");
+                // Launcher.frmStart = new SplashScreen(@"Images\icon.ico"); // before
+                Launcher.frmStart = new SplashScreen(@"Images\icon.png"); // 2026-12-04 22:27:36 1st bug:修复开屏logo不显示的问题
                 Launcher.frmStart.Show(false, true);
             }
 
