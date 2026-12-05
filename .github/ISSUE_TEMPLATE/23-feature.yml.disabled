@@ -9,9 +9,9 @@ body:
       label: "检查项 / Checklist"
       description: "请逐个检查下列项目，并勾选确认。/ Please review each item below and check the boxes to confirm."
       options:
-        - label: "我已在 [Issues 页面](https://github.com/PCL-Community/PCL-CE/issues?q=is%3Aissue+) 中搜索，确认了这一提案未在社区版被提交过 / I have searched the [Issues page](https://github.com/PCL-Community/PCL-CE/issues?q=is%3Aissue+) and confirmed that this proposal has not been submitted to the Community Edition yet."
+        - label: "我已在 [Issues 页面](https://github.com/inkideal/PCL2-FoggyIsland/issues?q=is%3Aissue+) 中搜索，确认了这一提案未在社区版被提交过 / I have searched the [Issues page](https://github.com/inkideal/PCL2-FoggyIsland/issues?q=is%3Aissue+) and confirmed that this proposal has not been submitted to the Community Edition yet."
           required: true
-        - label: "我确认只是全部选中而没有[仔细确认](https://github.com/PCL-Community/PCL-CE/issues?q=is%3Aissue+)就直接提交了这个 Issue，并且同意这个 Issue 可以直接被关闭 / I confirm that I checked all boxes without carefully reading them, and agree that this issue may be closed without further notice."
+        - label: "我确认只是全部选中而没有[仔细确认](https://github.com/inkideal/PCL2-FoggyIsland/issues?q=is%3Aissue+)就直接提交了这个 Issue，并且同意这个 Issue 可以直接被关闭 / I confirm that I checked all boxes without carefully reading them, and agree that this issue may be closed without further notice."
           required: false
         - label: "我确认我的提案是对某一个具体功能，而不是一堆功能要求挤在一个 Issue 里 / I confirm that this proposal focuses on a single specific feature, rather than multiple unrelated feature requests in one issue."
           required: true
@@ -22,7 +22,7 @@ body:
     attributes:
       label: "官方版原 Issue 编号 / Original Official Issue Number"
       description: "如果这个 Issue 是从官方版转交过来的，请将原 Issue 标题旁的**编号**输入到下方预设文本的 `#` 后，不要输入任何其他非数字字符。**若不是，请清空下方输入框。** / If this issue was transferred from the official version, enter only the **number** shown next to the original Issue title after the `#` below. Do not enter any non-numeric characters. **If not applicable, leave this field blank.**"
-      value: "- Meloong-Git/PCL#"
+      value: "- inkideal/PCL2-FoggyIsland#"
   - type: textarea
     id: "yml-3"
     attributes:
