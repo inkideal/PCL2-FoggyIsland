@@ -335,7 +335,8 @@ public partial class PageSetupUpdate : IPageView
 
     private void BtnChangelog_Click(object sender, MouseButtonEventArgs e)
     {
-        Common.OpenWebsite("https://github.com/PCL-Community/PCL2-CE/releases/v" + Common.VersionBaseName);
+        // Common.OpenWebsite("https://github.com/PCL-Community/PCL2-CE/releases/v" + Common.VersionBaseName);
+        Common.OpenWebsite("https://github.com/inkideal/PCL2-FoggyIsland/releases"); // 2026-12-05 10:45:41 1st 放弃了代码里拼写完release的tag（原来的实现tag好像没拼对 为防止tag没写对导致报错所以就跳转release里让用户自己找嗯对）
     }
 
     public string VersionNameFormat(string str) => PageSetupUpdateViewModel.VersionNameFormat(str);

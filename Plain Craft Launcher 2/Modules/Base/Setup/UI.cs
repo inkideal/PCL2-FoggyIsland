@@ -196,7 +196,7 @@ public partial class Setup
                 if (value == 2)
                     CustomEventService.SetEventData(
                         ui.HintCustom,
-                        "https://github.com/PCL-Community/PCL-CE/discussions");
+                        "https://github.com/inkideal/PCL2-FoggyIsland/issues"); // 2026-12-05 10:43:04 1st依旧修改 原本是discussion但是仓库没开那就用issue
             }
         }
 

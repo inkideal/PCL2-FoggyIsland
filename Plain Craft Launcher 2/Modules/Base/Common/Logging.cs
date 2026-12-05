@@ -361,7 +361,7 @@ public static partial class Common
                 == 1);
         if (shouldOpenLogFolder)
             OpenExplorer(ExePath + @"PCL\Log\");
-        OpenWebsite("https://github.com/PCL-Community/PCL2-CE/issues/");
+        OpenWebsite("https://github.com/inkideal/PCL2-FoggyIsland/issues/"); // 2026-12-05 10:34:01 1st chore:更改仓库issue地址
     }
 
     /// <summary>

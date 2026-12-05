@@ -181,7 +181,7 @@ public partial class PageSetupLeft : IPageView
                 }
                 case 2:
                 {
-                    Common.OpenWebsite("https://github.com/PCL-Community/PCL2-CE/issues/");
+                    Common.OpenWebsite("https://github.com/inkideal/PCL2-FoggyIsland/issues/"); // 2026-12-05 10:41:57 1st 修改设置页反馈按钮的打开的仓库的地址
                     break;
                 }
             }
