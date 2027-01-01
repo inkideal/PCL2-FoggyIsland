@@ -21,6 +21,8 @@ public static partial class GameWatcher
                 WatcherUi.Current?.ShowHint(Lang.Text("Watcher.Crash.Hint"));
 
                 WatcherUi.Current?.ShowFeedback();
+                string[] latestLogSnapshot;                  // 2027-01-01 14:21:40 close #3
+                lock (_latestLogLock) latestLogSnapshot = [.. latestLog]; // 2027-01-01 14:21:48 close #3
                 LauncherCommon.RunInNewThread(
                     () =>
                     {
@@ -29,7 +31,7 @@ public static partial class GameWatcher
                             _pid,
                             version,
                             version.PathIndie,
-                            [.. latestLog],
+                            latestLogSnapshot,  // 2027-01-01 14:23:20 close #3
                             [
                                 version.PathInstance + version.Name + ".json",
                                 LogWrapper.CurrentLogger.CurrentLogFiles.Last(),

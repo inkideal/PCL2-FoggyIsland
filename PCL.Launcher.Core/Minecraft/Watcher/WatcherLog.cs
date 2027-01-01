@@ -157,10 +157,13 @@ public static partial class GameWatcher
 
             text = NormalizeLogLineEndings(text);
             latestLog.Enqueue(text);
+            lock (_latestLogLock)                            //2027-01-01 14:20:24 close #3
+            {
+                latestLog.Enqueue(text);
 
-            if (latestLog.Count >= 501)
-                latestLog.Dequeue();
-
+                if (latestLog.Count >= 501)
+                    latestLog.Dequeue();
+            }
             UpdateLogProgress(text);
             HandleMinecraftStateFromLog(text);
         }

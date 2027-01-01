@@ -23,6 +23,7 @@ public static partial class GameWatcher
         private readonly int _pid;
 
         private readonly object _waitingLogLock = new();
+        private readonly object _latestLogLock = new(); // 2027-01-01 14:19:30 close #3
         private readonly string _windowTitle;
 
         private bool _isWindowAppeared;
